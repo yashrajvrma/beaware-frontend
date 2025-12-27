@@ -1,7 +1,7 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom"
-import { Home } from "@/pages/Home"
-import { Report } from "@/pages/Report"
-import { Toaster } from "@/components/ui/sonner"
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { Home } from "@/pages/Home";
+import { Report } from "@/pages/Report";
+import { Toaster } from "@/components/ui/sonner";
 
 function App() {
   return (
@@ -12,7 +12,7 @@ function App() {
       </Routes>
       <Toaster />
     </Router>
-  )
+  );
 }
 
-export default App
+export default App;
